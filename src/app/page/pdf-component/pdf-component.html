@@ -1,0 +1,5 @@
+<div class="flex gap-4 flex-wrap">
+    @for(document of this.documents; track $index){
+        <span (click)="openDocument(document.filename)">  ---{{document.filename}}---  </span>
+    }
+</div>

@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Display } from './display';
+import { PdfComponent } from './pdf-component';
 
-describe('Display', () => {
-  let component: Display;
-  let fixture: ComponentFixture<Display>;
+describe('PdfComponent', () => {
+  let component: PdfComponent;
+  let fixture: ComponentFixture<PdfComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Display]
+      imports: [PdfComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(Display);
+    fixture = TestBed.createComponent(PdfComponent);
     component = fixture.componentInstance;
     await fixture.whenStable();
   });
